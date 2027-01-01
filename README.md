@@ -6,6 +6,8 @@ entre os temas.
 
 Inspirado, com carinho, na ideia de preservar conhecimento entre eras.
 
+Site: https://gabrielevandro.github.io/cognitive-encyclopedia/
+
 ## Estrutura
 
 - **Eras** — as partes do livro
